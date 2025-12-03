@@ -1,0 +1,24 @@
+.responsive-img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+/* 手机端：hover仅缩放 */
+@media (max-width: 767px) {
+    .responsive-img:hover {
+        transform: scale(1.1);
+    }
+}
+/* 平板端：hover缩放+轻微平移 */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .responsive-img:hover {
+        transform: scale(1.08) translateY(-5px);
+    }
+}
+/* 电脑端：hover缩放+旋转+阴影 */
+@media (min-width: 1024px) {
+    .responsive-img:hover {
+        transform: scale(1.05) rotate(2deg);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+}
